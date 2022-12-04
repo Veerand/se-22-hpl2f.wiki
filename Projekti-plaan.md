@@ -1,0 +1,1 @@
+[Me koostasime plaani google docs'is](https://docs.google.com/document/d/1OwhUsMaRq5wLSKMYbylx6qRsF5svD8_dDrVKt0C0CCo/edit?usp=sharing)
