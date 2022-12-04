@@ -1,1 +1,1 @@
-Welcome to the se-22-hpl2f wiki!
+Teretulemast sissejuhatus erialasse 2022 HPL2F rühma projekti vikisse
