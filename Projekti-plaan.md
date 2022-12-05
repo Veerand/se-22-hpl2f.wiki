@@ -2,5 +2,6 @@
 
 Kuna projekt ise oli väike ning kõik soovisid harjutada siis me ei teinud väga jäika tööde jaotust. Põhiline jaotus oli selles, et erinevad lehed jaotusid erinevate inimeste seas ning siis ühtlustasime üheskoos.
 * Pealeht (index.html) - Siim Neljanidk
-* Arvustused (leht_2.html) - Romet Vislapuu
+* Arvustused ja Meist (leht_2.html ja leht_4.html) - Romet Vislapuu
 * Galerii (leht_3.html) - Taavi Christopher Tuisk
+
